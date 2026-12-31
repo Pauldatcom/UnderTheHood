@@ -118,6 +118,8 @@ mov rbx, [rbp-16]
 
 Lecture et écriture de valeurs en mémoire à partir de RBP, avec des exercices combinant RAX, RBX et des adresses relatives à RBP.
 
+**Fiche de synthèse :** `assembly/x86-64/stack.md` — tracé d'une stack frame complète (prologue, corps, épilogue) et erreurs classiques.
+
 ---
 
 ## 4. Feuille de route — Suite du parcours
